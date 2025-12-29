@@ -1,49 +1,125 @@
 * {
-    padding: 0;
-    margin: 0;
-}
-.contact-section {
-    height: 400px;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
+.contact-section {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+/* ================= IMAGE ================= */
 .contact-img {
-    padding-top: 20px;
+  padding-top: 20px;
 }
 
 .contact-img img {
-    border-radius: 30px 0 0 30px;
-    height: 250px;
+  height: 250px;
+  width: 350px;
+  object-fit: cover;
+  border-radius: 30px 0 0 30px;
 }
 
+/* ================= INFO ================= */
 .contact-info {
-    height: 250px;
-    margin-top: 20px;
-    padding: 10px;
-    border-radius: 0 30px 30px 0;
-    background-color: rgb(206, 201, 201);
+  height: 250px;
+  margin-top: 20px;
+  border-radius: 0 30px 30px 0;
+  background-color: rgb(206, 201, 201);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .contact-info h1 {
-    padding: 10px;
-    margin: 5px;
-    font-size: 40px;
-    font-weight: 600;
-    color: darkblue;
+  font-size: 40px;
+  font-weight: 600;
+  color: darkblue;
+  margin-bottom: 10px;
 }
 
 .contact-info span {
-    color: rgb(38, 140, 187);
+  color: rgb(38, 140, 187);
 }
 
 .contact-info p {
-    padding: 10px;
-    margin: 5px;
-    font-size: 20px;
-    font-weight: 200;
-    color: rgb(136, 132, 132);
+  font-size: 18px;
+  font-weight: 400;
+  color: rgb(136, 132, 132);
+  line-height: 1.6;
+}
+
+/* =================================================
+   📱 TABLET (max-width: 1024px)
+================================================= */
+@media (max-width: 1024px) {
+  .contact-img img,
+  .contact-info {
+    height: 220px;
+  }
+
+  .contact-info h1 {
+    font-size: 32px;
+  }
+
+  .contact-info p {
+    font-size: 16px;
+  }
+}
+
+/* =================================================
+   📱 MOBILE (max-width: 768px)
+================================================= */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-img img {
+    width: 100%;
+    max-width: 400px;
+    height: 220px;
+    border-radius: 30px 30px 0 0;
+  }
+
+  .contact-info {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 0 0 30px 30px;
+  }
+
+  .contact-info h1 {
+    font-size: 26px;
+  }
+
+  .contact-info p {
+    font-size: 15px;
+  }
+}
+
+/* =================================================
+   📱 SMALL MOBILE (max-width: 480px)
+================================================= */
+@media (max-width: 480px) {
+  .contact-img img {
+    height: 200px;
+  }
+
+  .contact-info h1 {
+    font-size: 22px;
+  }
+
+  .contact-info p {
+    font-size: 14px;
+  }
 }

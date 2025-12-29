@@ -1,0 +1,136 @@
+.navbar-section {
+    height: 650px;
+    background-image: url('https://img.freepik.com/premium-photo/modern-architecture-sky_1122-13010.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family:Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.info-div {
+    padding: 10px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.div-1 {
+    width: 350px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.div-1 p{
+    display: flex;
+    flex-direction: row;
+}
+
+.div-2 {
+    width: 200px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-main {
+    width: auto;
+    height: 150px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 5px 0;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 300px;
+    height: auto;
+    padding: 10px 5px 5px 15px;
+    margin: 10px 5px 5px 15px;
+}
+
+.logo img {
+    width: 300px;
+    height: 100px;
+}
+
+.nav-li {
+    width: 950px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: darkblue;
+}
+
+.nav-li li {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-li li:hover {
+    color: #076EAE;
+}
+
+.dropdown span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 100;
+}
+
+.dropdown-menu li {
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+.dropdown-menu li:hover {
+  background: #4ba5bb;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  margin-top: 20px;
+  margin-right: 10px;
+  border-radius: 10px;
+}
+
+.content {
+    padding: 100px 0 0 50px;
+}
+
+.company-name {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 5px;
+}
+
+.heading {
+    font-size: 45px;
+    font-weight: 900;
+    padding-top: 50px;
+    letter-spacing: 2.5px;
+}
+
+.desc {
+    padding-top: 15px;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
